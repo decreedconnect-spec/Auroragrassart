@@ -1,64 +1,100 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101010">
-  <meta name="description" content="Modern Mobility Team — practical guidance for a smoother car subscription experience.">
-  <title>Modern Mobility Team | Aurora Grassart</title>
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Modern Mobility Team – persönliche Mobilitätsberatung und Unterstützung rund um SIXT Auto-Abonnements.">
+  <title>Modern Mobility Team | Menschen hinter der Mobilität</title>
   <style>
-    :root{--bg:#101010;--panel:#191919;--text:#f7f5f1;--muted:#b8b5af;--orange:#ff6b1a;--line:#303030}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,Arial,sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line)}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--orange)}
-    nav{display:flex;gap:28px;color:var(--muted);font-size:14px}nav a:hover,.text-link:hover{color:var(--orange)}
-    .hero{padding:105px 0 92px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,#4a2414 0,transparent 36%),linear-gradient(115deg,#101010 55%,#19110d)}
-    .eyebrow{color:var(--orange);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-    h1{font-size:clamp(46px,7vw,82px);line-height:1.02;letter-spacing:-.055em;max-width:820px;margin:20px 0}
-    h1 em{font-style:normal;color:var(--orange)}.lead{color:var(--muted);font-size:19px;max-width:610px}
-    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;padding:13px 21px;border:1px solid var(--orange);font-weight:700;font-size:14px}.btn.primary{background:var(--orange);color:#15100d}.btn.secondary{border-color:#555}
-    section{padding:82px 0}.section-head{max-width:660px;margin-bottom:38px}h2{font-size:clamp(32px,4vw,48px);line-height:1.1;letter-spacing:-.04em;margin:12px 0 16px}.section-head p,.muted{color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.item{background:var(--panel);border:1px solid var(--line);padding:27px;min-height:190px}.number{color:var(--orange);font-size:13px;font-weight:800}.item h3{margin:16px 0 8px;font-size:21px}.item p{margin:0;color:var(--muted)}
-    .statement{background:#171717;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.statement-inner{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.statement p{color:var(--muted);font-size:17px}
-    .contact{background:linear-gradient(120deg,#24150e,#151515 65%);text-align:center}.contact .section-head{margin:0 auto 26px}.contact p{color:var(--muted)}
-    footer{padding:25px 0;color:#8f8b85;font-size:13px;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    @media(max-width:700px){nav{gap:14px;font-size:12px}.hero{padding:76px 0}.grid,.statement-inner{grid-template-columns:1fr}section{padding:62px 0}.item{min-height:0}}
-    @media(max-width:430px){nav a:nth-child(2){display:none}.wrap{width:min(100% - 30px,1120px)}}
+    :root{--black:#111;--ink:#191919;--panel:#202020;--white:#fff;--muted:#b9b9b9;--orange:#ff5000;--line:#353535;--paper:#f5f5f3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font:16px/1.65 Inter,Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .topline{height:4px;background:var(--orange)}header{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.08em;font-size:15px}.brand-mark{width:12px;height:30px;background:var(--orange);display:inline-block}.brand small{display:block;color:#aaa;font-size:9px;letter-spacing:.22em;font-weight:600;margin-top:-3px}
+    nav{display:flex;align-items:center;gap:27px;color:#d0d0d0;font-size:13px;font-weight:650}nav a:hover,.text-link:hover{color:var(--orange)}
+    .tools{display:flex;align-items:center;gap:10px}.lang{border:1px solid #555;background:transparent;color:#fff;padding:8px 10px;font-size:11px;font-weight:800;cursor:pointer}.lang:hover{border-color:var(--orange)}
+    .hero{padding:88px 0 76px;background:radial-gradient(ellipse at 82% 28%,rgba(255,80,0,.18),transparent 34%),linear-gradient(120deg,#111 0%,#171717 60%,#21150f 100%);border-bottom:1px solid var(--line)}
+    .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);font-weight:850}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+    h1{font-size:clamp(45px,6.5vw,78px);line-height:1.01;letter-spacing:-.06em;margin:19px 0 22px;max-width:780px}h1 span{color:var(--orange)}.lead{font-size:18px;color:#c4c4c4;max-width:630px;margin:0}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;font-size:13px;font-weight:800;border:1px solid var(--orange)}.btn.primary{background:var(--orange);color:#111}.btn.secondary{border-color:#626262}.btn:hover{transform:translateY(-1px)}
+    .hero-note{border-left:3px solid var(--orange);padding:20px 24px;background:rgba(255,255,255,.045);max-width:390px;margin-left:auto}.hero-note strong{display:block;font-size:18px;margin-bottom:6px}.hero-note p{margin:0;color:#bdbdbd;font-size:13px}
+    section{padding:82px 0}.section-top{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:35px}.section-top>div{max-width:700px}h2{font-size:clamp(32px,4vw,49px);line-height:1.08;letter-spacing:-.045em;margin:12px 0} .intro{color:var(--muted);max-width:640px;margin:0}
+    .company-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.company-card{padding:30px;background:var(--panel);border:1px solid var(--line);min-height:210px}.company-card .index{color:var(--orange);font-size:11px;font-weight:850;letter-spacing:.14em}.company-card h3{font-size:21px;margin:16px 0 8px}.company-card p{color:var(--muted);margin:0;font-size:14px}
+    .team-section{background:var(--paper);color:#171717}.team-section .eyebrow{color:#e94a00}.team-section .intro{color:#5f5f5f}
+    .profile{display:grid;grid-template-columns:340px 1fr;gap:0;background:#fff;border:1px solid #ddd;box-shadow:0 18px 55px rgba(0,0,0,.08);max-width:920px}
+    .portrait{min-height:360px;background:linear-gradient(145deg,#1a1a1a,#333 70%,#4b1c0b);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;color:white}
+    .portrait:before{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(255,80,0,.5);border-radius:50%;transform:translate(50px,-35px)}
+    .portrait:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(255,255,255,.15);border-radius:50%;transform:translate(-35px,65px)}
+    .monogram{font-size:90px;font-weight:850;letter-spacing:-.1em;z-index:1}.portrait-label{position:absolute;bottom:18px;left:20px;color:#ddd;font-size:9px;letter-spacing:.16em;text-transform:uppercase;z-index:2}
+    .profile-copy{padding:38px 42px;display:flex;flex-direction:column;justify-content:center}.profile-copy .role{color:#e94a00;font-size:11px;letter-spacing:.16em;font-weight:850;text-transform:uppercase}.profile-copy h3{font-size:35px;letter-spacing:-.04em;margin:9px 0 4px}.profile-copy .sub{color:#777;font-size:13px;margin:0 0 20px}.profile-copy p{color:#505050;margin:0 0 20px}.profile-meta{display:flex;gap:9px;flex-wrap:wrap}.tag{border:1px solid #ddd;padding:7px 10px;color:#444;font-size:11px;font-weight:700}
+    .structure{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}.role-card{padding:25px;border:1px solid var(--line);background:#191919}.role-card .symbol{width:38px;height:38px;background:rgba(255,80,0,.13);color:var(--orange);display:grid;place-items:center;font-size:17px;font-weight:900}.role-card h3{font-size:17px;margin:18px 0 7px}.role-card p{color:var(--muted);font-size:13px;margin:0}
+    .statement{background:#191919;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.statement-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:center}.statement-grid p{font-size:18px;color:#c2c2c2;margin:0}
+    .contact{background:linear-gradient(110deg,#24130c,#151515 70%);text-align:center}.contact .intro{margin:0 auto}.contact .actions{justify-content:center}
+    footer{padding:25px 0;color:#929292;font-size:12px;border-top:1px solid var(--line)}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.disclaimer{max-width:700px}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero-note{margin:0}.profile{grid-template-columns:260px 1fr}.profile-copy{padding:28px}.structure{grid-template-columns:1fr 1fr}.statement-grid{grid-template-columns:1fr;gap:20px}}
+    @media(max-width:620px){.wrap{width:calc(100% - 32px)}.nav{height:68px}.brand{font-size:12px}nav{gap:13px;font-size:11px}nav a:nth-child(2){display:none}.hero{padding:65px 0}.hero-note{max-width:none}section{padding:62px 0}.section-top{display:block}.company-grid,.structure{grid-template-columns:1fr}.profile{grid-template-columns:1fr}.portrait{min-height:245px}.monogram{font-size:72px}.profile-copy{padding:28px 24px}.profile-copy h3{font-size:29px}.tools{gap:5px}}
+    @media(max-width:390px){nav a:nth-child(3){display:none}.lang{padding:7px}}
   </style>
 </head>
 <body>
+  <div class="topline"></div>
   <header><div class="wrap nav">
-    <a class="brand" href="#">MODERN <span>MOBILITY</span></a>
-    <nav aria-label="Main navigation"><a href="#approach">Our approach</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+    <a class="brand" href="#top"><i class="brand-mark"></i><span>MODERN MOBILITY<small>TEAM · GERMANY</small></span></a>
+    <nav aria-label="Hauptnavigation"><a href="#unternehmen" data-de="Unternehmen" data-en="Company">Unternehmen</a><a href="#team" data-de="Team" data-en="Team">Team</a><a href="#arbeitsweise" data-de="Arbeitsweise" data-en="Our approach">Arbeitsweise</a><a href="#kontakt" data-de="Kontakt" data-en="Contact">Kontakt</a></nav>
+    <div class="tools"><button class="lang" id="language" type="button" aria-label="Switch language">EN</button></div>
   </div></header>
-  <main>
-    <section class="hero"><div class="wrap">
-      <div class="eyebrow">Modern Mobility Team · Aurora Grassart</div>
-      <h1>More than a car.<br><em>A smoother journey.</em></h1>
-      <p class="lead">Clear, personal guidance through your car subscription journey — from choosing a vehicle to getting ready for the road.</p>
-      <div class="actions"><a class="btn primary" href="#contact">Start a conversation</a><a class="btn secondary" href="#services">Explore how we help</a></div>
+  <main id="top">
+    <section class="hero"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow" data-de="Persönlich. Klar. Mobil." data-en="Personal. Clear. Mobile.">Persönlich. Klar. Mobil.</div>
+        <h1 data-de="Mobilität beginnt mit den <span>richtigen Menschen.</span>" data-en="Mobility starts with the <span>right people.</span>">Mobilität beginnt mit den <span>richtigen Menschen.</span></h1>
+        <p class="lead" data-de="Lernen Sie das Modern Mobility Team kennen – persönliche Ansprechpartner für Orientierung, Fahrzeugauswahl und die nächsten Schritte rund um Ihr Auto-Abonnement." data-en="Meet the Modern Mobility Team — personal contacts for guidance, vehicle selection and the steps involved in your car subscription.">Lernen Sie das Modern Mobility Team kennen – persönliche Ansprechpartner für Orientierung, Fahrzeugauswahl und die nächsten Schritte rund um Ihr Auto-Abonnement.</p>
+        <div class="actions"><a class="btn primary" href="#team" data-de="Unser Team kennenlernen" data-en="Meet the team">Unser Team kennenlernen</a><a class="btn secondary" href="#unternehmen" data-de="Wer wir sind" data-en="Who we are">Wer wir sind</a></div>
+      </div>
+      <aside class="hero-note"><strong data-de="Ein persönlicher Kontakt. Klare nächste Schritte." data-en="A personal contact. Clear next steps.">Ein persönlicher Kontakt. Klare nächste Schritte.</strong><p data-de="Wir möchten Mobilität verständlich machen – vom ersten Gespräch bis zur Fahrzeugübergabe." data-en="We aim to make mobility easier to understand — from the first conversation to vehicle handover.">Wir möchten Mobilität verständlich machen – vom ersten Gespräch bis zur Fahrzeugübergabe.</p></aside>
     </div></section>
-    <section id="approach"><div class="wrap statement-inner">
-      <div><div class="eyebrow">A more considered experience</div><h2>Mobility should feel straightforward.</h2></div>
-      <p>Finding the right car is only one part of the process. We help you understand your options, coordinate the practical steps and feel informed before you drive away.</p>
-    </div></section>
-    <section id="services"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">How we support you</div><h2>Guidance at every important step.</h2><p>Practical assistance shaped around your vehicle choice and mobility needs.</p></div>
-      <div class="grid">
-        <article class="item"><div class="number">01 / VEHICLE SELECTION</div><h3>Find the right fit</h3><p>Talk through vehicle options based on your preferences and intended use, whether personal or business.</p></article>
-        <article class="item"><div class="number">02 / BOOKING SUPPORT</div><h3>Make the process clearer</h3><p>Guidance with booking coordination, required paperwork and the steps leading up to handover.</p></article>
-        <article class="item"><div class="number">03 / BEFORE HANDOVER</div><h3>Document the details</h3><p>Support with a pre-handover vehicle check and photo documentation, so the vehicle's condition is recorded.</p></article>
-        <article class="item"><div class="number">04 / ONGOING GUIDANCE</div><h3>Someone to speak to</h3><p>A point of contact for questions during the process and guidance when you need help understanding the next step.</p></article>
+
+    <section id="unternehmen"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow" data-de="Das Unternehmen" data-en="The organisation">Das Unternehmen</div><h2 data-de="Ein Team. Ein klarer Anspruch." data-en="One team. A clear commitment.">Ein Team. Ein klarer Anspruch.</h2><p class="intro" data-de="Modern Mobility Team steht für persönliche Orientierung im Bereich Auto-Abonnement. Wir begleiten Interessenten durch die praktischen Schritte und helfen dabei, passende Optionen besser einzuordnen." data-en="Modern Mobility Team provides personal guidance around car subscriptions. We help people navigate the practical steps and understand the options available to them.">Modern Mobility Team steht für persönliche Orientierung im Bereich Auto-Abonnement. Wir begleiten Interessenten durch die praktischen Schritte und helfen dabei, passende Optionen besser einzuordnen.</p></div></div>
+      <div class="company-grid">
+        <article class="company-card"><span class="index">01 / BERATUNG</span><h3 data-de="Persönlich statt anonym" data-en="Personal, not anonymous">Persönlich statt anonym</h3><p data-de="Ein direkter Ansprechpartner hilft dabei, Fragen zu klären, Wünsche zu verstehen und die nächsten Schritte zu koordinieren." data-en="A direct point of contact helps answer questions, understand requirements and coordinate the next steps.">Ein direkter Ansprechpartner hilft dabei, Fragen zu klären, Wünsche zu verstehen und die nächsten Schritte zu koordinieren.</p></article>
+        <article class="company-card"><span class="index">02 / MOBILITÄT</span><h3 data-de="Auf den Bedarf abgestimmt" data-en="Built around your needs">Auf den Bedarf abgestimmt</h3><p data-de="Ob private oder geschäftliche Nutzung: Im Mittelpunkt stehen das passende Fahrzeug und ein nachvollziehbarer Ablauf." data-en="Whether for personal or business use, the focus is on a suitable vehicle and a process that is easy to follow.">Ob private oder geschäftliche Nutzung: Im Mittelpunkt stehen das passende Fahrzeug und ein nachvollziehbarer Ablauf.</p></article>
       </div>
     </div></section>
-    <section class="contact" id="contact"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Let's get started</div><h2>Tell us what mobility looks like for you.</h2><p>Whether you have a specific car in mind or are still comparing options, start with a conversation.</p></div>
-      <p><strong>Aurora Grassart</strong><br>Modern Mobility Team</p>
-      <p class="muted">Contact details can be added here once you choose the preferred business contact channel.</p>
+
+    <section class="team-section" id="team"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow" data-de="Die Menschen dahinter" data-en="The people behind it">Die Menschen dahinter</div><h2 data-de="Lernen Sie Ihre Ansprechpartnerin kennen." data-en="Meet your point of contact.">Lernen Sie Ihre Ansprechpartnerin kennen.</h2><p class="intro" data-de="Ein guter Service beginnt mit Menschen, die erreichbar sind und Verantwortung für ihre Aufgaben übernehmen." data-en="Good service starts with people who are accessible and take responsibility for their work.">Ein guter Service beginnt mit Menschen, die erreichbar sind und Verantwortung für ihre Aufgaben übernehmen.</p></div></div>
+      <article class="profile">
+        <div class="portrait" aria-label="Initialen AG als vorläufiges Profilmotiv"><span class="monogram">AG</span><span class="portrait-label" data-de="Profilfoto wird ergänzt" data-en="Profile photo to be added">Profilfoto wird ergänzt</span></div>
+        <div class="profile-copy"><span class="role" data-de="Teamleitung · Mobilitätsberatung" data-en="Team lead · Mobility consulting">Teamleitung · Mobilitätsberatung</span><h3>Aurora Grassart</h3><p class="sub">Modern Mobility Team</p><p data-de="Aurora ist Ihre Ansprechpartnerin für die Orientierung rund um das Auto-Abonnement. Sie unterstützt bei der Fahrzeugauswahl, begleitet die Abstimmung der nächsten Schritte und legt Wert auf eine nachvollziehbare Kommunikation vor der Übergabe." data-en="Aurora is a point of contact for guidance around car subscriptions. She helps with vehicle selection, coordinates the next steps and values clear communication before handover.">Aurora ist Ihre Ansprechpartnerin für die Orientierung rund um das Auto-Abonnement. Sie unterstützt bei der Fahrzeugauswahl, begleitet die Abstimmung der nächsten Schritte und legt Wert auf eine nachvollziehbare Kommunikation vor der Übergabe.</p><div class="profile-meta"><span class="tag" data-de="Fahrzeugauswahl" data-en="Vehicle selection">Fahrzeugauswahl</span><span class="tag" data-de="Buchungsbegleitung" data-en="Booking guidance">Buchungsbegleitung</span><span class="tag" data-de="Kundenbetreuung" data-en="Customer support">Kundenbetreuung</span></div></div>
+      </article>
     </div></section>
+
+    <section id="arbeitsweise"><div class="wrap">
+      <div class="section-top"><div><div class="eyebrow" data-de="So arbeiten wir" data-en="How we work">So arbeiten wir</div><h2 data-de="Unterstützung, die über die Fahrzeugwahl hinausgeht." data-en="Support that goes beyond choosing a car.">Unterstützung, die über die Fahrzeugwahl hinausgeht.</h2><p class="intro" data-de="Die Betreuung orientiert sich an den Schritten, die für eine gut vorbereitete Fahrzeugübernahme wichtig sind." data-en="Our guidance focuses on the steps that matter for a well-prepared vehicle handover.">Die Betreuung orientiert sich an den Schritten, die für eine gut vorbereitete Fahrzeugübernahme wichtig sind.</p></div></div>
+      <div class="structure">
+        <article class="role-card"><span class="symbol">01</span><h3 data-de="Fahrzeug & Bedarf" data-en="Vehicle & requirements">Fahrzeug & Bedarf</h3><p data-de="Wünsche, Nutzungsart und Fahrzeugoptionen gemeinsam einordnen." data-en="Understand preferences, intended use and available vehicle options together.">Wünsche, Nutzungsart und Fahrzeugoptionen gemeinsam einordnen.</p></article>
+        <article class="role-card"><span class="symbol">02</span><h3 data-de="Buchung & Vorbereitung" data-en="Booking & preparation">Buchung & Vorbereitung</h3><p data-de="Bei Abstimmung, Unterlagen und den organisatorischen Schritten unterstützen." data-en="Assist with coordination, paperwork and practical arrangements.">Bei Abstimmung, Unterlagen und den organisatorischen Schritten unterstützen.</p></article>
+        <article class="role-card"><span class="symbol">03</span><h3 data-de="Übergabe & Dokumentation" data-en="Handover & documentation">Übergabe & Dokumentation</h3><p data-de="Fahrzeugzustand vor der Übergabe prüfen und vorhandene Details fotografisch festhalten." data-en="Check the vehicle before handover and record relevant condition details with photographs.">Fahrzeugzustand vor der Übergabe prüfen und vorhandene Details fotografisch festhalten.</p></article>
+      </div>
+    </div></section>
+
+    <section class="statement"><div class="wrap statement-grid"><div><div class="eyebrow" data-de="Unser Anspruch" data-en="Our commitment">Unser Anspruch</div><h2 data-de="Klarheit schafft Vertrauen." data-en="Clarity builds trust.">Klarheit schafft Vertrauen.</h2></div><p data-de="Wir möchten, dass Sie wissen, mit wem Sie sprechen, welche Unterstützung Sie erwarten können und was als Nächstes passiert. Deshalb setzen wir auf direkte Kommunikation und nachvollziehbare Abläufe." data-en="We want you to know who you are speaking with, what support you can expect and what happens next. That is why we value direct communication and clear processes.">Wir möchten, dass Sie wissen, mit wem Sie sprechen, welche Unterstützung Sie erwarten können und was als Nächstes passiert. Deshalb setzen wir auf direkte Kommunikation und nachvollziehbare Abläufe.</p></div></section>
+
+    <section class="contact" id="kontakt"><div class="wrap"><div class="eyebrow" data-de="Nehmen Sie Kontakt auf" data-en="Get in touch">Nehmen Sie Kontakt auf</div><h2 data-de="Sprechen wir über Ihre Mobilität." data-en="Let's talk about your mobility.">Sprechen wir über Ihre Mobilität.</h2><p class="intro" data-de="Sie haben bereits ein Fahrzeug im Blick oder möchten sich zunächst orientieren? Wir freuen uns auf Ihre Nachricht." data-en="Already have a vehicle in mind, or just starting to explore? We look forward to hearing from you.">Sie haben bereits ein Fahrzeug im Blick oder möchten sich zunächst orientieren? Wir freuen uns auf Ihre Nachricht.</p><div class="actions"><a class="btn primary" href="mailto:">Kontakt per E-Mail</a></div></div></section>
   </main>
-  <footer><div class="wrap"><span>© <span id="year"></span> Modern Mobility Team</span><span>Independently operated mobility guidance.</span></div></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Modern Mobility Team</span><span class="disclaimer" data-de="Unabhängige Mobilitätsberatungs-Präsenz. Diese Website ist keine offizielle SIXT-Unternehmenswebsite und wird nicht als solche betrieben." data-en="Independent mobility guidance presence. This website is not an official SIXT corporate website and is not operated as one.">Unabhängige Mobilitätsberatungs-Präsenz. Diese Website ist keine offizielle SIXT-Unternehmenswebsite und wird nicht als solche betrieben.</span></div></footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    let language='de';
+    document.getElementById('language').addEventListener('click',function(){
+      language=language==='de'?'en':'de';
+      document.documentElement.lang=language;
+      document.querySelectorAll('[data-de][data-en]').forEach(function(el){el.innerHTML=el.getAttribute('data-'+language)});
+      this.textContent=language==='de'?'EN':'DE';
+      this.setAttribute('aria-label',language==='de'?'Switch to English':'Auf Deutsch wechseln');
+    });
+  </script>
 </body>
 </html>
