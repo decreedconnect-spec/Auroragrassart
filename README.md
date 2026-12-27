@@ -1,26 +1,32 @@
-# Aurora Grassart — Modern Mobility
+# SIXT+ · Team Orange — Aurora Grassart
 
-A responsive profile and team website for Aurora Grassart and the Modern Mobility team.
+A responsive professional profile and mobility-team introduction for Aurora Grassart.
 
-## Add the two supplied photographs
+## Website
 
-Upload the two JPG files from `aurora-site-real-photos.zip` into a folder named `assets` in this repository. Keep the filenames unchanged:
-
-- `assets/aurora-grassart.jpg` — Aurora's supplied profile portrait
-- `assets/modern-mobility-team.jpg` — supplied team photograph
-
-The vehicle gallery uses official SIXT fleet image URLs. It includes a note that pictured vehicles are examples only and that current availability and guaranteed-model terms must be checked in the live offer.
-
-## Customer reviews
-
-The site includes a customer-feedback section. It intentionally does not show made-up testimonials, star ratings or review counts. Add customer feedback only when the original review or customer-approved wording is available.
+The site is a lightweight static website built with HTML and CSS in `index.html`. It includes:
+- Aurora's professional introduction
+- Team Orange / modern mobility overview
+- A clear explanation of the consultation approach
+- General car-subscription FAQs
+- Direct email contact: **auroragrassart@consultant.com**
 
 ## Publish with GitHub Pages
 
-In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
+1. Open this repository on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose branch **main** and folder **/(root)**, then click **Save**.
+5. Wait for GitHub Pages to finish deploying. The expected address is:
 
-Expected site address: https://decreedconnect-spec.github.io/Auroragrassart/
+   https://decreedconnect-spec.github.io/Auroragrassart/
 
-## Before public launch
+If Pages is already enabled for this repository, the latest commit will deploy automatically.
 
-Confirm the displayed email address and WhatsApp number are current, and add the legally required Impressum and Datenschutzerklärung for the site's operator. The Aurora name badge says **Team Lead**; it is not presented as an external identity verification.
+## Editing
+
+The full site is in `index.html`. It uses no build tools or package installation. Update the file directly to change copy, styles or images.
+
+## Important
+
+This is an independent professional profile and team introduction, not an official SIXT corporate website. SIXT and SIXT+ are trademarks of their respective owners. Do not imply corporate endorsement or guaranteed offers. Availability, prices, insurance, included services and contractual terms must be confirmed in the individual provider quotation and contract.
